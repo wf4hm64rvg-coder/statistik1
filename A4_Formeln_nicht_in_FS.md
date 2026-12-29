@@ -3,7 +3,7 @@
 Geprüft gegen: Formelsammlung Statistik v1.1 (Martin Schnauss), 4 Seiten + Tabellen z, t, Binomial.
 Diese Liste wird nach jedem Thema ergänzt. Am Schluss daraus die 2 A4-Seiten von Hand schreiben.
 
-Stand: 29.12.2026 · bis jetzt: Woche 2–6 (Kennzahlen, zwei Variablen, Kombinatorik, Wahrscheinlichkeit)
+Stand: 30.12.2026 · bis jetzt: Woche 2–8 (Kennzahlen, zwei Variablen, Kombinatorik, Wahrscheinlichkeit, Binomial, Dichten)
 
 ---
 
@@ -72,6 +72,21 @@ Stand: 29.12.2026 · bis jetzt: Woche 2–6 (Kennzahlen, zwei Variablen, Kombina
 | σ statt σ² | Wird nach der Standardabweichung gefragt → Wurzel aus n·p·(1−p) | 10 · 0.25 · 0.75 = 1.875 → σ = 1.369 |
 | Tabelle mit TR | HOME → Statistics → 1-Variable → in der Tabelle TOOLS → Frequency → On · x = Werte, Freq = Wahrscheinlichkeiten · μ = x̄, σ = **σx** (nicht sx!) | 0/5/20 mit 0.6/0.3/0.1 → μ = 3.5, σ = 5.937 |
 | Lineare Transformation: σ | σ(a + bX) = \|b\| · σ(X) · a verschiebt nur, ändert die Streuung nicht | Y = X − 4 → σ bleibt gleich |
+
+## Woche 7–8: Stetige Verteilungen
+
+(Uniform: Höhe 1/(b−a), E = (a+b)/2, σ² = (b−a)²/12 stehen in der FS 6.2.)
+
+| Was | Formel / Regel | Mini-Beispiel |
+|---|---|---|
+| Grundidee | Wahrscheinlichkeit = Fläche unter f(x) · Gesamtfläche = 1 · P(X = genau a) = 0, darum P(X < a) = P(X ≤ a) | |
+| Ist es eine Dichte? | 1) nirgends negativ (bei Geraden: Ränder einsetzen) · 2) Gesamtfläche = 1 | f = 1 − x auf [0, 2]: f(2) = −1 → keine Dichte |
+| Flächen ohne Integral | Rechteck = Breite · Höhe · Dreieck = Breite · Höhe ÷ 2 | |
+| Unbekannte Höhe (h, c) | Fläche = 1 setzen und auflösen · Dreieck: Breite · h ÷ 2 = 1 | Dreieck 0–4: 4·h/2 = 1 → h = 0.5 · Rechteck 2–6: 4·c = 1 → c = 0.25 |
+| Höhe an der Grenze | Bei schräger Linie: Höhe an der GRENZE ablesen, nicht die Spitze. Steigung = Höhe ÷ Breite | Dreieck 0–4, h = 0.5: bei x = 1 Höhe 0.25 → P(X < 1) = 1·0.25/2 = 0.125 |
+| Rezept | Skizze → Fläche einzeichnen → Höhe an der Grenze → Fläche rechnen → Tricks: Symmetrie, «zwischen» = 1 − Ränder | P(1 < X < 3) = 1 − 0.125 − 0.125 = 0.75 |
+| Integral mit TR | HOME → Calculate → CATALOG → Func Analysis → Integration (∫) · Mitte: f(x) mit x-Taste · unten/oben: x-Bereich (nicht die Höhe!) · bei dx nichts | ∫₀² 0.5x dx = 1 |
+| Normal CD mit TR | HOME → Distribution → Normal CD → Lower, Upper, μ, σ · «keine Grenze» = −9999 bzw. 9999 · Minus-Vorzeichen: SHIFT, dann − · Varianz gegeben → zuerst Wurzel | μ = 500, σ = 10: P(X < 490) = 0.1587 |
 
 ---
 
