@@ -3,7 +3,7 @@
 Geprüft gegen: Formelsammlung Statistik v1.1 (Martin Schnauss), 4 Seiten + Tabellen z, t, Binomial.
 Diese Liste wird nach jedem Thema ergänzt. Am Schluss daraus die 2 A4-Seiten von Hand schreiben.
 
-Stand: 30.12.2026 · bis jetzt: Woche 2–8 (Kennzahlen, zwei Variablen, Kombinatorik, Wahrscheinlichkeit, Binomial, Dichten)
+Stand: 29.12.2026 · bis jetzt: Woche 2–8 (Kennzahlen, zwei Variablen, Kombinatorik, Wahrscheinlichkeit, Binomial, Dichten)
 
 ---
 
