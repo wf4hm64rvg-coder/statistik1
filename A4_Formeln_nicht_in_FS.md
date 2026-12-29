@@ -91,6 +91,9 @@ Stand: 29.12.2026 · bis jetzt: Woche 2–8 (Kennzahlen, zwei Variablen, Kombina
 | Normal CD oder Inverse? | Grenze gegeben, Wahrscheinlichkeit gesucht → Normal CD · Wahrscheinlichkeit gegeben, Grenze gesucht → Inverse Normal | |
 | Inverse Normal mit TR | HOME → Distribution → Inverse Normal → Area, μ, σ · **Area = immer Fläche LINKS** · «die besten / schwersten 15 %» → Area 0.85 · Plausibilität: Die Besten liegen über μ | μ = 70, σ = 12, beste 15 %: Area 0.85 → 82.44 |
 | z-Tabelle bei negativem z | Die Tabelle hat nur positive z: F(−z) = 1 − F(z) · P(X > a) = 1 − F(z) | z = −1.25: 1 − 0.8944 = 0.1056 |
+| z-Tabelle ablesen | z aufteilen: Zeile = 1. Nachkommastelle, Spalte = 2. Nachkommastelle · Wert = Fläche LINKS von z | z = 1.25: Zeile 1.2, Spalte 0.05 → 0.8944 |
+| Zweistufig: Normal → Binomial | Erkennung: Normalverteilung + mehrere Stücke («Karton mit 10») · Stufe 1: p für EIN Stück mit Normal CD · Stufe 2: Binomial PD/CD mit diesem p | p = P(X < 1000) = 0.0912 → höchstens 1 von 10: CD x = 1 → 0.7700 |
+| «höchstens k» | heisst 0, 1, …, k (die 0 gehört dazu!) → CD, nicht PD | höchstens 1 = 0 oder 1 |
 
 ---
 
