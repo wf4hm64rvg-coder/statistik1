@@ -3,7 +3,7 @@
 Geprüft gegen: Formelsammlung Statistik v1.1 (Martin Schnauss), 4 Seiten + Tabellen z, t, Binomial.
 Diese Liste wird nach jedem Thema ergänzt. Am Schluss daraus die 2 A4-Seiten von Hand schreiben.
 
-Stand: 29.12.2026 · bis jetzt: Woche 2–8 (Kennzahlen, zwei Variablen, Kombinatorik, Wahrscheinlichkeit, Binomial, Dichten)
+Stand: 29.12.2026 · bis jetzt: Woche 2–9 (Kennzahlen, zwei Variablen, Kombinatorik, Wahrscheinlichkeit, Binomial, Dichten, Stichprobe)
 
 ---
 
@@ -84,6 +84,7 @@ Stand: 29.12.2026 · bis jetzt: Woche 2–8 (Kennzahlen, zwei Variablen, Kombina
 | Flächen ohne Integral | Rechteck = Breite · Höhe · Dreieck = Breite · Höhe ÷ 2 | |
 | Unbekannte Höhe (h, c) | Fläche = 1 setzen und auflösen · Dreieck: Breite · h ÷ 2 = 1 | Dreieck 0–4: 4·h/2 = 1 → h = 0.5 · Rechteck 2–6: 4·c = 1 → c = 0.25 |
 | Höhe an der Grenze | Bei schräger Linie: Höhe an der GRENZE ablesen, nicht die Spitze. Steigung = Höhe ÷ Breite | Dreieck 0–4, h = 0.5: bei x = 1 Höhe 0.25 → P(X < 1) = 1·0.25/2 = 0.125 |
+| Dreieck mit Spitze nicht in der Mitte | an der Spitze in zwei Dreiecke teilen, jedes einzeln: Breite · h ÷ 2 | 0–10, Spitze bei 2: h = 0.2 → P(X < 2) = 2·0.2/2 = 0.2, P(X > 2) = 8·0.2/2 = 0.8 |
 | Rezept | Skizze → Fläche einzeichnen → Höhe an der Grenze → Fläche rechnen → Tricks: Symmetrie, «zwischen» = 1 − Ränder | P(1 < X < 3) = 1 − 0.125 − 0.125 = 0.75 |
 | Integral mit TR | HOME → Calculate → CATALOG → Func Analysis → Integration (∫) · Mitte: f(x) mit x-Taste · unten/oben: x-Bereich (nicht die Höhe!) · bei dx nichts | ∫₀² 0.5x dx = 1 |
 | Normal CD mit TR | HOME → Distribution → Normal CD → Lower, Upper, μ, σ · «keine Grenze» = −9999 bzw. 9999 · Minus-Vorzeichen: SHIFT, dann − · Varianz gegeben → zuerst Wurzel | μ = 500, σ = 10: P(X < 490) = 0.1587 |
@@ -94,6 +95,17 @@ Stand: 29.12.2026 · bis jetzt: Woche 2–8 (Kennzahlen, zwei Variablen, Kombina
 | z-Tabelle ablesen | z aufteilen: Zeile = 1. Nachkommastelle, Spalte = 2. Nachkommastelle · Wert = Fläche LINKS von z | z = 1.25: Zeile 1.2, Spalte 0.05 → 0.8944 |
 | Zweistufig: Normal → Binomial | Erkennung: Normalverteilung + mehrere Stücke («Karton mit 10») · Stufe 1: p für EIN Stück mit Normal CD · Stufe 2: Binomial PD/CD mit diesem p | p = P(X < 1000) = 0.0912 → höchstens 1 von 10: CD x = 1 → 0.7700 |
 | «höchstens k» | heisst 0, 1, …, k (die 0 gehört dazu!) → CD, nicht PD | höchstens 1 = 0 oder 1 |
+
+## Woche 9: Stichprobenverteilung
+
+(σ/√n steht in der FS 6.1.1. Hier steht, WANN man es braucht.)
+
+| Was | Formel / Regel | Mini-Beispiel |
+|---|---|---|
+| Einzelwert oder Durchschnitt? | ein einzelnes Stück → σ bleibt · «Durchschnitt», «Mittelwert», «mittlere …» von n Stück → σ ÷ √n | μ = 1200, σ = 150: eine Birne σ = 150 · Durchschnitt von 36: σ = 25 |
+| Im TR | Normal CD wie immer, μ bleibt gleich, nur bei σ kommt σ ÷ √n hinein | P(Durchschnitt < 1150) = 0.0228 · eine Birne: 0.3694 |
+| Typische Fehler | ÷ n statt ÷ √n · ÷ √n beim Einzelwert · «unter» und «über» vertauscht | σ = 8, n = 16: 8 ÷ 4 = 2 (nicht 0.5) |
+| Summe von n Stück | μ der Summe = n · μ · σ der Summe = σ · √n (nur bei unabhängigen Stücken) | 25 Pakete, μ = 20, σ = 2: Summe μ = 500, σ = 10 |
 
 ---
 
