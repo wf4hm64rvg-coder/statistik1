@@ -64,7 +64,8 @@ Stand: 29.12.2026 · bis jetzt: Woche 2–6 (Kennzahlen, zwei Variablen, Kombina
 | Was | Formel / Regel | Mini-Beispiel |
 |---|---|---|
 | Wann binomial? | n gleiche Versuche · unabhängig · nur Treffer / kein Treffer · p immer gleich («mit Zurücklegen») | |
-| PD oder CD? | «genau k» → Binomial PD · «höchstens», «mindestens», «mehr als», «weniger als» → Binomial CD | |
+| PD oder CD? | ein Kästchen («genau k», «keiner» = genau 0) → Binomial PD · Bereich («höchstens», «mindestens», «mehr als», «weniger als») → Binomial CD | |
+| Kästchen-Methode für CD | 0 1 2 … n aufschreiben, Gefragtes markieren. Markierung beginnt links bei 0 → x = letzte markierte Zahl. Markierung geht bis rechts → x = letzte FREIE Zahl, dann 1 − Ans | mind. 2 von 8, p = 0.3: □□■■■■■■■ → x = 1 → 1 − 0.2553 = 0.7447 |
 | CD zählt von 0 bis x | höchstens k: P(X ≤ k) direkt · weniger als k: P(X ≤ k−1) · mindestens k: 1 − P(X ≤ k−1) · mehr als k: 1 − P(X ≤ k) | 10 Würfe, mind. 3 Sechsen: 1 − P(X ≤ 2) = 0.2248 |
 | TR-Wege | HOME → Distribution → Binomial PD bzw. CD → Variable → x, N, p · danach 1 − Ans | |
 | Kontrolle ohne TR | Binomial-Tabelle in der FS (n bis 12) | n = 10, x = 3, p = 0.25 → 0.2503 |
