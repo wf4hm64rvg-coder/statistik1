@@ -87,6 +87,10 @@ Stand: 30.12.2026 · bis jetzt: Woche 2–8 (Kennzahlen, zwei Variablen, Kombina
 | Rezept | Skizze → Fläche einzeichnen → Höhe an der Grenze → Fläche rechnen → Tricks: Symmetrie, «zwischen» = 1 − Ränder | P(1 < X < 3) = 1 − 0.125 − 0.125 = 0.75 |
 | Integral mit TR | HOME → Calculate → CATALOG → Func Analysis → Integration (∫) · Mitte: f(x) mit x-Taste · unten/oben: x-Bereich (nicht die Höhe!) · bei dx nichts | ∫₀² 0.5x dx = 1 |
 | Normal CD mit TR | HOME → Distribution → Normal CD → Lower, Upper, μ, σ · «keine Grenze» = −9999 bzw. 9999 · Minus-Vorzeichen: SHIFT, dann − · Varianz gegeben → zuerst Wurzel | μ = 500, σ = 10: P(X < 490) = 0.1587 |
+| Lage-Check Normal | Wert < μ → links, Wert > μ → rechts · P(X < a) mit a < μ ist kleiner als 0.5 usw. | |
+| Normal CD oder Inverse? | Grenze gegeben, Wahrscheinlichkeit gesucht → Normal CD · Wahrscheinlichkeit gegeben, Grenze gesucht → Inverse Normal | |
+| Inverse Normal mit TR | HOME → Distribution → Inverse Normal → Area, μ, σ · **Area = immer Fläche LINKS** · «die besten / schwersten 15 %» → Area 0.85 · Plausibilität: Die Besten liegen über μ | μ = 70, σ = 12, beste 15 %: Area 0.85 → 82.44 |
+| z-Tabelle bei negativem z | Die Tabelle hat nur positive z: F(−z) = 1 − F(z) · P(X > a) = 1 − F(z) | z = −1.25: 1 − 0.8944 = 0.1056 |
 
 ---
 
