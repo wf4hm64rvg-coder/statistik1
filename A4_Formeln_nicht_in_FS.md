@@ -1,0 +1,80 @@
+# A4-Sammlung: Formeln und Regeln, die NICHT in der Formelsammlung stehen
+
+Geprüft gegen: Formelsammlung Statistik v1.1 (Martin Schnauss), 4 Seiten + Tabellen z, t, Binomial.
+Diese Liste wird nach jedem Thema ergänzt. Am Schluss daraus die 2 A4-Seiten von Hand schreiben.
+
+Stand: 29.12.2026 · bis jetzt: Woche 2–6 (Kennzahlen, zwei Variablen, Kombinatorik, Wahrscheinlichkeit)
+
+---
+
+## Woche 2: Kennzahlen
+
+| Was | Formel / Regel | Mini-Beispiel |
+|---|---|---|
+| Median | sortieren, mittlerer Wert. Bei gerader Anzahl: Mittel der zwei mittleren | 4, 6, 6, 8 → (6+6)/2 = 6 |
+| Abweichung | xᵢ − x̄. Kontrolle: Summe aller Abweichungen = 0 | 4, 6, 6, 8 → −2, 0, 0, +2 |
+| IQR | IQR = Q3 − Q1 | Q1 = 4.5, Q3 = 13 → IQR 8.5 |
+| Ausreisser-Zäune | unten: Q1 − 1.5·IQR · oben: Q3 + 1.5·IQR | −8.25 und 25.75 → 30 ist Ausreisser |
+| Quartile mit TR | Bei n = 6, 10, 14, 18 … (n durch 4 gibt Rest 2) rechnet der TR anders als der Kurs → von Hand mit Rang 0.25·(n+1) | n = 10: TR 5 und 12, Kurs 4.5 und 13 |
+| Geometrische Rendite | n = Anzahl Zeitabschnitte (nicht Anzahl Kurse). Prozent als Faktor: +20 % = 1.2, −10 % = 0.9 | 100 → 120 → 108: √(1.2·0.9) − 1 = 3.92 % |
+| sx oder σx | Stichprobe: sx · ganze Grundgesamtheit oder Wahrscheinlichkeitstabelle: σx | |
+
+## Woche 3: Kennzahlen bei zwei Variablen
+
+| Was | Formel / Regel | Mini-Beispiel |
+|---|---|---|
+| Kovarianz von Hand | s_xy = Σ(xᵢ − x̄)(yᵢ − ȳ) / (n − 1) | (1,6),(2,4),(3,2): (−2 + 0 − 2)/2 = −2 |
+| Kovarianz mit TR | s_xy = r · sx · sy · oder s_xy = (Σxy − n·x̄·ȳ)/(n − 1) | |
+| Korrelation | r = s_xy / (sx · sy) (FS 7.1 Nr. 15 umgestellt) | s_xy = 2, sx = 1, sy = 2 → r = 1 |
+| Vorzeichen-Regel Produkt | gleiche Vorzeichen → +, verschiedene → − | (−1)·(+2) = −2 |
+| r deuten | Vorzeichen = Richtung (+ steigend, − fallend) · Nähe zu ±1 = Stärke · s_xy und r haben immer dasselbe Vorzeichen | |
+| r = 0 | heisst nur «kein LINEARER Zusammenhang», nicht automatisch unabhängig (z. B. U-Form) | |
+
+## Woche 4: Kombinatorik
+
+| Was | Formel / Regel | Mini-Beispiel |
+|---|---|---|
+| Multiplikationsregel | Möglichkeiten der einzelnen Schritte mal rechnen | 3 T-Shirts · 2 Hosen = 6 |
+| Fakultät | n! = n·(n−1)·…·1 = alle n in eine Reihe. n! = nPn | 5 Bücher: 5! = 120 |
+| Wann was? | Wiederholung erlaubt → n^k · keine Wiederholung + Reihenfolge zählt → nPr · keine Wiederholung + Reihenfolge egal → nCr | |
+| n und k | n = wie viele zur Auswahl (grössere Zahl) · k = wie viele Plätze / ausgewählt | PIN: n = 10, k = 4 |
+| P oder C? | Plätze mit Namen (Präsident, Vize, Rang) → P · alle gleich (Team, Gruppe) → C | 8P3 = 336, 10C3 = 120 |
+| n^k lesen | unten: Möglichkeiten pro Stelle · oben: Anzahl Stellen · 0 ist auch eine Ziffer | PIN mit Wiederholung: 10⁴ |
+| «Mindestens ein» (Anzahl) | alle − keine | PIN mit mind. einer 0: 10⁴ − 9⁴ = 3439 |
+
+## Woche 5: Wahrscheinlichkeitsrechnung
+
+| Was | Formel / Regel | Mini-Beispiel |
+|---|---|---|
+| Bedingte Wahrscheinlichkeit | P(A \| B) = P(A ∩ B) / P(B) (FS 4.1 umgestellt). Durch die Gruppe NACH dem Strich teilen | 20/60 = 0.3333 |
+| Unabhängigkeit prüfen | unabhängig ⇔ P(A)·P(B) = P(A ∩ B) | 0.6·0.35 = 0.21 ≠ 0.25 → abhängig |
+| Disjunkt | P(A ∩ B) = 0 → P(A ∪ B) = P(A) + P(B) · disjunkt (mit P > 0) ist IMMER abhängig | Bus und Velo |
+| «Mindestens ein» (Wahrscheinlichkeit) | 1 − P(keins pro Versuch)^n (nur bei unabhängigen Versuchen) | 4 Würfe: 1 − (5/6)⁴ = 0.5177 |
+| Baum | entlang eines Pfades mal · mehrere passende Pfade plus · Äste an jeder Gabel = 1 | |
+| Totale Wahrscheinlichkeit | P(B) = P(A)·P(B \| A) + P(nicht A)·P(B \| nicht A) | 0.7·0.2 + 0.3·0.05 = 0.155 |
+| Bayes | gesuchter Pfad ÷ Summe aller passenden Pfade | 0.14 / 0.155 = 0.9032 |
+| Bayes mit Personen | mit 1000 Personen: krank/gesund aufteilen → Positive in beiden Gruppen → gesuchte Positive ÷ alle Positiven | 18 / 116 = 15.52 % |
+| Test-Fachwörter | Prävalenz = P(krank) · Sensitivität = P(positiv \| krank) · falsch-positiv = P(positiv \| gesund) · Spezifität = P(negativ \| gesund) = 1 − falsch-positiv | |
+| Runden | auf 4 Stellen runden, nicht abschneiden | 0.41666 → 0.4167 |
+
+## Woche 6: Diskrete Verteilungen
+
+(Binomialformel, E(X) = n·p und σ² = n·p·(1−p) stehen in der FS 5.1, darum hier nicht nötig.)
+
+| Was | Formel / Regel | Mini-Beispiel |
+|---|---|---|
+| Wann binomial? | n gleiche Versuche · unabhängig · nur Treffer / kein Treffer · p immer gleich («mit Zurücklegen») | |
+
+---
+
+## Was schon IN der FS steht (nicht abschreiben)
+
+- 2.1–2.7: Mittel, geometrisches Mittel, geometrische Rendite, σ², s², s, CV, Quartil-Regel, Perzentil, E(a+bX) und Var(a+bX)
+- 3: Kombination und Permutation, jeweils ohne und mit Wiederholung
+- 4.1: P(nicht A) = 1 − P(A), P(A ∪ B), P(A ∩ B) = P(A \| B)·P(B)
+- 4.2: günstige/mögliche, Erwartungswert und Streuung einer Zufallsvariablen
+- 5.1: Binomialverteilung, E(X), σ²
+- 6.1: Normalverteilung, Z = (x − μ)/σ, σ/√n, Korrekturfaktor bei n/N > 5 %, t mit f = n − 1
+- 6.2: Uniformverteilung, E(X), σ²
+- 7: Kovarianz-Korrelation (Nr. 15), R² = ρ², Regressionsgerade, b₁, b₀, SST/SSR/SSE, R², s²e, s²b0, s²b1
+- Tabellen: z-Tabelle, t-Tabelle, Binomial-Tabelle (n bis 12)
