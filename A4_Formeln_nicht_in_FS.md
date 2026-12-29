@@ -7,6 +7,35 @@ Stand: 29.12.2026 · bis jetzt: Woche 2–9 (Kennzahlen, zwei Variablen, Kombina
 
 ---
 
+## ZUERST: Welcher Weg? (Entscheidungshilfe, gehört zuoberst aufs A4)
+
+| Im Text steht | Weg |
+|---|---|
+| «normalverteilt», Grenze gegeben, Wahrscheinlichkeit gesucht | Normal CD |
+| «normalverteilt», Prozent gegeben, Grenze gesucht | Inverse Normal (Area = Fläche LINKS) |
+| «Durchschnitt», «mittlere …» von n Stück | zuerst σ ÷ √n, dann Normal CD |
+| «zusammen», «Gesamtgewicht» von n Stück | μ = n·μ, σ = σ·√n, dann Normal CD |
+| «k von n Stück», p gegeben | Binomial |
+| «k von n Stück» UND normalverteilt | Stufe 1: p für ein Stück mit Normal CD · Stufe 2: Binomial mit diesem p |
+| «gleichverteilt zwischen a und b» | Rechteck: Breite · Höhe, Höhe = 1/(b − a) |
+
+**Normal, 3 Fragen:** 1) Varianz? → Wurzel · 2) Durchschnitt? → ÷ √n · 3) Welche Fläche?
+
+| Fläche | Lower | Upper |
+|---|---|---|
+| unter a | −9999 | a |
+| über a | a | 9999 |
+| zwischen a und b | a | b |
+| weicht um mehr als d von μ ab | linker Rand: −9999 | μ − d, danach mal 2 |
+
+**Binomial, 3 Fragen:** Kästchen 0 bis n aufschreiben und Gefragtes markieren.
+
+| Markiert ist | Menü | x | 1 − Ans? |
+|---|---|---|---|
+| ein Kästchen | PD | diese Zahl | nein |
+| mehrere, beginnt links bei 0 | CD | letzte markierte Zahl | nein |
+| mehrere, geht bis rechts zu n | CD | letzte FREIE Zahl | ja |
+
 ## Woche 2: Kennzahlen
 
 | Was | Formel / Regel | Mini-Beispiel |
