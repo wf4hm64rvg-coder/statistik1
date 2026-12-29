@@ -68,6 +68,9 @@ Stand: 29.12.2026 · bis jetzt: Woche 2–6 (Kennzahlen, zwei Variablen, Kombina
 | CD zählt von 0 bis x | höchstens k: P(X ≤ k) direkt · weniger als k: P(X ≤ k−1) · mindestens k: 1 − P(X ≤ k−1) · mehr als k: 1 − P(X ≤ k) | 10 Würfe, mind. 3 Sechsen: 1 − P(X ≤ 2) = 0.2248 |
 | TR-Wege | HOME → Distribution → Binomial PD bzw. CD → Variable → x, N, p · danach 1 − Ans | |
 | Kontrolle ohne TR | Binomial-Tabelle in der FS (n bis 12) | n = 10, x = 3, p = 0.25 → 0.2503 |
+| σ statt σ² | Wird nach der Standardabweichung gefragt → Wurzel aus n·p·(1−p) | 10 · 0.25 · 0.75 = 1.875 → σ = 1.369 |
+| Tabelle mit TR | HOME → Statistics → 1-Variable → in der Tabelle TOOLS → Frequency → On · x = Werte, Freq = Wahrscheinlichkeiten · μ = x̄, σ = **σx** (nicht sx!) | 0/5/20 mit 0.6/0.3/0.1 → μ = 3.5, σ = 5.937 |
+| Lineare Transformation: σ | σ(a + bX) = \|b\| · σ(X) · a verschiebt nur, ändert die Streuung nicht | Y = X − 4 → σ bleibt gleich |
 
 ---
 
