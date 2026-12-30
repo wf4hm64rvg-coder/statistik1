@@ -10,7 +10,7 @@
 Geprüft gegen: Formelsammlung Statistik v1.1 (Martin Schnauss). Wird nach jedem Thema ergänzt.
 Erlaubt in der Prüfung: 2 A4-Blätter, von Hand geschrieben, je nur eine Seite.
 
-Stand: 29.12.2026 · bis jetzt: Woche 2–9 (Kennzahlen, zwei Variablen, Kombinatorik, Wahrscheinlichkeit, Binomial, Dichten, Stichprobe)
+Stand: 30.12.2026 · bis jetzt: Woche 2–9 (Kennzahlen, zwei Variablen, Kombinatorik, Wahrscheinlichkeit, Binomial, Dichten, Stichprobe)
 
 ---
 
@@ -42,6 +42,17 @@ Stand: 29.12.2026 · bis jetzt: Woche 2–9 (Kennzahlen, zwei Variablen, Kombina
 | ein Kästchen | PD | diese Zahl | nein |
 | mehrere, beginnt links bei 0 | CD | letzte markierte Zahl | nein |
 | mehrere, geht bis rechts zu n | CD | letzte FREIE Zahl | ja |
+
+**Eselsbrücke Binomial:** Welche Zahlen will ich? Ab 0 → CD direkt · bis zum Ende → 1 − CD(die Zahl davor) · nur eine → PD. Das «1 −» gleich zu Beginn aufschreiben.
+
+**Mittlere oder Anzahl?** «mittlere Brenndauer von 10» = Durchschnitt → σ ÷ √n · «3 von 10 brennen kurz» = Anzahl → Normal CD, dann Binomial.
+
+**Taschenrechner einstellen und kontrollieren**
+
+- Kleine Zahlen normal anzeigen: SETTINGS → Calc Settings → Number Format → Norm → Norm 2
+- 5.45 ×10⁻³ heisst: Komma 3 Stellen nach links = 0.00545
+- Ergebnis fast 0 oder fast 1? Zuerst alle vier Felder prüfen (Lower, Upper, μ, σ)
+- Über oder unter 0.5? Passt das zur Seite von μ?
 
 ## FS-Wegweiser: Wo steht was? (nur nachschlagen)
 
@@ -83,6 +94,7 @@ Stand: 29.12.2026 · bis jetzt: Woche 2–9 (Kennzahlen, zwei Variablen, Kombina
 | Abweichung | xᵢ − x̄. Kontrolle: Summe aller Abweichungen = 0 | 4, 6, 6, 8 → −2, 0, 0, +2 | ✍️ A4 |
 | IQR | IQR = Q3 − Q1 | Q1 = 4.5, Q3 = 13 → IQR 8.5 | ✍️ A4 |
 | Ausreisser-Zäune | unten: Q1 − 1.5·IQR · oben: Q3 + 1.5·IQR | −8.25 und 25.75 → 30 ist Ausreisser | ✍️ A4 |
+| Rang oder Wert? | Rang = Platz, nur Zwischenschritt. Mit dem WERT weiterrechnen (IQR, Zäune) | Q3: Rang 7.5 → Wert 16 → Zaun 16 + 1.5·10 = 31 | ✍️ A4 |
 | Quartile mit TR | Bei n = 6, 10, 14, 18 … (n durch 4 gibt Rest 2) rechnet der TR anders als der Kurs → von Hand mit Rang 0.25·(n+1) | n = 10: TR 5 und 12, Kurs 4.5 und 13 | ✍️ A4 · Regel: **FS S. 1, 2.5** |
 | Geometrische Rendite | n = Anzahl Zeitabschnitte (nicht Anzahl Kurse). Prozent als Faktor: +20 % = 1.2, −10 % = 0.9 | 100 → 120 → 108: √(1.2·0.9) − 1 = 3.92 % | ✍️ A4 · Formel: **FS S. 1, 2.3** |
 | sx oder σx | Stichprobe: sx · ganze Grundgesamtheit oder Wahrscheinlichkeitstabelle: σx | | **FS S. 1, 1** |
@@ -122,6 +134,7 @@ Stand: 29.12.2026 · bis jetzt: Woche 2–9 (Kennzahlen, zwei Variablen, Kombina
 | Totale Wahrscheinlichkeit | P(B) = P(A)·P(B \| A) + P(nicht A)·P(B \| nicht A) | 0.7·0.2 + 0.3·0.05 = 0.155 | ✍️ A4 |
 | Bayes | gesuchter Pfad ÷ Summe aller passenden Pfade | 0.14 / 0.155 = 0.9032 | ✍️ A4 |
 | Bayes mit Personen | mit 1000 Personen: krank/gesund aufteilen → Positive in beiden Gruppen → gesuchte Positive ÷ alle Positiven | 18 / 116 = 15.52 % | ✍️ A4 |
+| Bayes-Tabelle | Zeilen: krank / gesund / zusammen · Spalten: Anzahl, positiv, NICHT positiv · Durch das Total der Spalte teilen, die man kennt | 5 % Betrug, 90 % / 4 % Alarm: P(Betrug \| Alarm) = 45/83 = 0.5422 · P(Betrug \| kein Alarm) = 5/917 = 0.0055 | ✍️ A4 |
 | Test-Fachwörter | Prävalenz = P(krank) · Sensitivität = P(positiv \| krank) · falsch-positiv = P(positiv \| gesund) · Spezifität = P(negativ \| gesund) = 1 − falsch-positiv | | ✍️ A4 |
 | Runden | auf 4 Stellen runden, nicht abschneiden | 0.41666 → 0.4167 | ✍️ A4 |
 
